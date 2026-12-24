@@ -19,8 +19,8 @@
  ;; the prop and event wiring and the app loop. An app that pins glimmer
  ;; itself wins over this pin: jolt's deps walk is breadth-first.
  :deps {jolt-lang/glimmer {:git/url "https://github.com/jolt-lang/glimmer"
-                           :git/tag "v0.2.3"
-                           :git/sha "d5e1a3933a4fb2a67c9027f482132a53fda7eeed"}}
+                           :git/tag "v0.2.5"
+                           :git/sha "ac80cf5ba3a08a6bfbe0d459a843a55ed7b2b025"}}
 
  ;; The demo's test needs the demo, so :test puts examples/ on the path too.
  ;; An Android example cannot be `jolt run`; it is built into a shared
